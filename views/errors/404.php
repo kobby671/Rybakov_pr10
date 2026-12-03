@@ -1,0 +1,1 @@
+<section class="empty"><h1>404 — страница не найдена</h1><a href="/">На главную</a></section>

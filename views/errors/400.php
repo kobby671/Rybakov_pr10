@@ -1,0 +1,1 @@
+<section class="empty"><h1>Некорректный запрос</h1><p><?= e($message ?? 'Запрос не прошёл проверку.') ?></p><a href="/cart">Вернуться</a></section>

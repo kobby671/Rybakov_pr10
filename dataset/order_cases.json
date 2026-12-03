@@ -1,0 +1,38 @@
+[
+  {
+    "case": "empty",
+    "input": {},
+    "valid": false
+  },
+  {
+    "case": "bad_email",
+    "input": {
+      "name": "Иван",
+      "email": "bad",
+      "delivery": "courier",
+      "phone": "+7 900 000-00-00",
+      "address": "Москва"
+    },
+    "valid": false
+  },
+  {
+    "case": "ok",
+    "input": {
+      "name": "Иван",
+      "email": "ivan@example.test",
+      "delivery": "pickup",
+      "phone": "+7 900 000-00-00"
+    },
+    "valid": true
+  },
+  {
+    "case": "unknown_delivery",
+    "input": {
+      "name": "Иван",
+      "email": "ivan@example.test",
+      "delivery": "unknown",
+      "phone": "+7 900 000-00-00"
+    },
+    "valid": false
+  }
+]
